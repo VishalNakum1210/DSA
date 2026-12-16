@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0118-pascals-triangle](https://github.com/VishalNakum1210/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/VishalNakum1210/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0392-is-subsequence](https://github.com/VishalNakum1210/DSA/tree/master/0392-is-subsequence) |
 ## Hash Table
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/VishalNakum1210/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/VishalNakum1210/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/VishalNakum1210/DSA/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/VishalNakum1210/DSA/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/VishalNakum1210/DSA/tree/master/0412-fizz-buzz) |
 | [0500-keyboard-row](https://github.com/VishalNakum1210/DSA/tree/master/0500-keyboard-row) |
 | [0520-detect-capital](https://github.com/VishalNakum1210/DSA/tree/master/0520-detect-capital) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/VishalNakum1210/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/VishalNakum1210/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/VishalNakum1210/DSA/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/VishalNakum1210/DSA/tree/master/0392-is-subsequence) |
 | [0917-reverse-only-letters](https://github.com/VishalNakum1210/DSA/tree/master/0917-reverse-only-letters) |
 | [1089-duplicate-zeros](https://github.com/VishalNakum1210/DSA/tree/master/1089-duplicate-zeros) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/VishalNakum1210/DSA/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
