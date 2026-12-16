@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/VishalNakum1210/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/VishalNakum1210/DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/VishalNakum1210/DSA/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/VishalNakum1210/DSA/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/VishalNakum1210/DSA/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/VishalNakum1210/DSA/tree/master/0628-maximum-product-of-three-numbers) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/VishalNakum1210/DSA/tree/master/0412-fizz-buzz) |
 | [2390-removing-stars-from-a-string](https://github.com/VishalNakum1210/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Bucket Sort
@@ -304,4 +306,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/VishalNakum1210/DSA/tree/master/1095-find-in-mountain-array) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
