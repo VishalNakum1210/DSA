@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/VishalNakum1210/DSA/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/VishalNakum1210/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/VishalNakum1210/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0392-is-subsequence](https://github.com/VishalNakum1210/DSA/tree/master/0392-is-subsequence) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/VishalNakum1210/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/VishalNakum1210/DSA/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/VishalNakum1210/DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/VishalNakum1210/DSA/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/VishalNakum1210/DSA/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/VishalNakum1210/DSA/tree/master/0412-fizz-buzz) |
@@ -310,4 +312,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/VishalNakum1210/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
