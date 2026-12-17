@@ -1,17 +1,20 @@
 class Solution {
     public String cas(String s){
+        char[] sa = s.toCharArray();
         StringBuilder sb = new StringBuilder();
-        for(int i = 0; i < s.length(); i++){
-            int count = 1;
-            while(i < s.length()-1 && s.charAt(i) == s.charAt(i+1)){
-                    count++;
-                    System.out.println(count);
-                    i++;
-                }
-            sb.append(count);
-            sb.append(s.charAt(i));
+        char curr = sa[0];
+        int count = 0;
+        for(char n : sa){
+            if(curr == n) count++;
+            else{
+                sb.append(count);
+                sb.append(curr);
+                curr = n;
+                count = 1;
+            }
         }
-
+        sb.append(count);
+                sb.append(curr);
         return sb.toString();
     }
     public String countAndSay(int n) {
@@ -19,10 +22,10 @@ class Solution {
             return "1";
         }
         String value = "1";
+
         while(n > 1){
             value = cas(value);
             n--;
-            System.out.println(value);
         }
         return value;
     }
