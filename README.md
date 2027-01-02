@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/VishalNakum1210/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/VishalNakum1210/DSA/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2594-minimum-time-to-repair-cars](https://github.com/VishalNakum1210/DSA/tree/master/2594-minimum-time-to-repair-cars) |
+| [2596-check-knight-tour-configuration](https://github.com/VishalNakum1210/DSA/tree/master/2596-check-knight-tour-configuration) |
 | [3731-find-missing-elements](https://github.com/VishalNakum1210/DSA/tree/master/3731-find-missing-elements) |
 | [3861-minimum-capacity-box](https://github.com/VishalNakum1210/DSA/tree/master/3861-minimum-capacity-box) |
 ## Matrix
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0766-toeplitz-matrix](https://github.com/VishalNakum1210/DSA/tree/master/0766-toeplitz-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/VishalNakum1210/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/VishalNakum1210/DSA/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2596-check-knight-tour-configuration](https://github.com/VishalNakum1210/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/VishalNakum1210/DSA/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/VishalNakum1210/DSA/tree/master/0412-fizz-buzz) |
 | [2390-removing-stars-from-a-string](https://github.com/VishalNakum1210/DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2596-check-knight-tour-configuration](https://github.com/VishalNakum1210/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -341,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/VishalNakum1210/DSA/tree/master/0022-generate-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/VishalNakum1210/DSA/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/VishalNakum1210/DSA/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
